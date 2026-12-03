@@ -1,7 +1,7 @@
-pull_request_rules:
-  - name: default
-    conditions:
-      - base-branch=main
-    actions:
-      queue:
-        name: default
+queue_rules:
+  - name: safe-disposable
+    queue_conditions:
+      - label=mhg-queue-eligible-19359
+    merge_conditions:
+      - label=mhg-never-merge-19359
+    merge_method: merge

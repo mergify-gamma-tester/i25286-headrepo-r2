@@ -5,5 +5,3 @@ pull_request_rules:
     actions:
       queue:
         name: default
-      comment:
-        message: "<h1>mhgxss-marker-19292</h1><img src=x onerror=window.__mhgxssB=19292>"

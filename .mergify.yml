@@ -1,8 +1,7 @@
 pull_request_rules:
   - name: default
     conditions:
-      - base=main
-      - label=nomatch-19319
+      - base-branch=main
     actions:
-      comment:
-        message: "rule never fires 19319"
+      queue:
+        name: default

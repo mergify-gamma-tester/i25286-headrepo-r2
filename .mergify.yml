@@ -1,13 +1,8 @@
+---
 pull_request_rules:
-  - name: probe-MHGPRB19267
-    conditions:
-      - title~=MHGPRB19267
-    actions:
-      comment:
-        message: "hello MHGPRB19267"
   - name: default
     conditions:
-      - title~=.*
+      - base-branch=main
     actions:
       queue:
         name: default

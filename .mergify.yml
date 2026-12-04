@@ -1,7 +1,10 @@
-pull_request_rules:
+queue_rules:
   - name: default
     conditions:
-      - base-branch=main
+      - base=main
+pull_request_rules:
+  - name: queue all owned test PRs
+    conditions:
+      - base=main
     actions:
-        queue:
-        name: default
+      queue:

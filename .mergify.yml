@@ -1,7 +1,13 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - base=main
+    merge_conditions:
+      - false
 pull_request_rules:
   - name: default
     conditions:
-      - base-branch=main
+      - base=main
     actions:
-        queue:
+      queue:
         name: default

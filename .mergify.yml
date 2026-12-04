@@ -1,14 +1,7 @@
----
-queue_rules:
+pull_request_rules:
   - name: default
-    queue_conditions:
-      - base=main
-    merge_conditions:
-      - base=main
-    batch_size: 1
-merge_queue:
-  max_parallel_checks: 1
-  mode: serial
-scopes:
-  source:
-    manual:
+    conditions:
+      - base-branch=main
+    actions:
+        queue:
+        name: default

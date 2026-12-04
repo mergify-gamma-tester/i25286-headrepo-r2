@@ -1,7 +1,7 @@
 pull_request_rules:
   - name: default
     conditions:
-      - base-branch=main
+      - base-branch: main
     actions:
-        queue:
+      queue:
         name: default

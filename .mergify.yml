@@ -1,13 +1,7 @@
-queue_rules:
+pull_request_rules:
   - name: default
-    queue_conditions:
-      - base=main
-    merge_conditions:
-      - check-success=never-i20508
-    batch_size: 1
-scopes:
-  source:
-    manual: null
-merge_queue:
-  max_parallel_checks: 1
-  mode: serial
+    conditions:
+      - base-branch=main
+    actions:
+        queue:
+        name: default

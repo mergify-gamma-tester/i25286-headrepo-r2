@@ -3,7 +3,7 @@ queue_rules:
     queue_conditions:
       - base=main
     merge_conditions:
-      - base=main
+      - check-success=never-i20508
     batch_size: 1
 merge_queue:
   max_parallel_checks: 1

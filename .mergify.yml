@@ -3,7 +3,7 @@ queue_rules:
     queue_conditions:
       - base=main
     merge_conditions:
-      - false
+      - check-success=never-i20272
 pull_request_rules:
   - name: default
     conditions:

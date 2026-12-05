@@ -1,9 +1,7 @@
 pull_request_rules:
   - name: default
     conditions:
-      - base=main
+      - base-branch=main
     actions:
-      comment:
-        message: "MHG20921 A={{ 7*7 }} B={{ title }} C={{ user }} D={{ config }} E={{ author }} F={{ source_branch }}"
-      queue:
+        queue:
         name: default

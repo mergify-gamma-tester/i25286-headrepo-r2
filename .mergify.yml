@@ -1,7 +1,2 @@
-pull_request_rules:
-  - name: default
-    conditions:
-      - base=main
-    actions:
-      queue:
-        name: default
+not: [valid: yaml: at: all
+  - broken

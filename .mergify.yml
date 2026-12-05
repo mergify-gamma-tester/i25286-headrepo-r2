@@ -5,3 +5,7 @@ pull_request_rules:
     actions:
       queue:
         name: default
+
+scopes:
+  source:
+    manual: null

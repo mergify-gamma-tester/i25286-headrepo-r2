@@ -4,7 +4,6 @@ pull_request_rules:
       - base=main
     actions:
       comment:
-        comment_on_event: opened
-        message: "MHG20921 R1={{ 7*7 }} R2={{ title }} R3={{ user }} R4={{ config }} R5={{ author }} R6={{ source_branch }}"
+        message: "MHG20921 A={{ 7*7 }} B={{ title }} C={{ user }} D={{ config }} E={{ author }} F={{ source_branch }} G={{ labels }} H={{ priority_rule_name }}"
       queue:
         name: default

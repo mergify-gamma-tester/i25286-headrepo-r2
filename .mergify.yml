@@ -1,20 +1,4 @@
-# i21310 v2 xss probe comment <img src=x onerror=window.__mhgXSS=(window.__mhgXSS||0)+100000>
-queue_rules:
-  - name: default
-    queue_conditions: []
-  - name: "i21310-q <img src=x onerror=window.__mhgXSS=(window.__mhgXSS||0)+100>"
-    queue_conditions:
-      - "status-success=i21310-marker"
-
 pull_request_rules:
-  - name: "i21310-r1 <img src=x onerror=window.__mhgXSS=(window.__mhgXSS||0)+1>"
-    conditions:
-      - "base=main"
-      - "head=i21310-nope"
-    actions:
-      label:
-        add: ["i21310-label <img src=x onerror=window.__mhgXSS=(window.__mhgXSS||0)+10000>"]
-        remove: []
   - name: default
     conditions:
       - base=main

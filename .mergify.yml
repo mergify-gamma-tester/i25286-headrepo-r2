@@ -1,7 +1,11 @@
+# mhg21463 yaml comment <img src=x onerror=window.__mhg21463=1>
 pull_request_rules:
-  - name: default
+  - name: 'mhg21463 rule <img src=x onerror=window.__mhg21463=1>"><svg/onload=window.__mhg21463=2>'
     conditions:
       - base=main
+      - 'head~=mhg21463"><svg/onload=window.__mhg21463=1>'
     actions:
+      comment:
+        message: 'mhg21463 comment <img src=x onerror=window.__mhg21463=1>"><svg/onload=window.__mhg21463=2>'
       queue:
         name: default

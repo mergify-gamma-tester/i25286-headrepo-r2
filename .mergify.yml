@@ -1,7 +1,7 @@
 pull_request_rules:
   - name: mhg-i22134-ssti-canary
     conditions:
-      - "base != i22134-never-matching-branch"
+      - "head_branch=i22134-ssti-canary-2"
     actions:
       comment:
         message: |

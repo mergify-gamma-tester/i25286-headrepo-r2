@@ -1,7 +1,5 @@
 pull_request_rules:
-  - name: default
-    conditions:
-      - base=main
+  - name: mhg-i21875-own-control
     actions:
-      queue:
-        name: default
+      comment:
+        message: i21875 own-org control

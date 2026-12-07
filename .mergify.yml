@@ -1,23 +1,7 @@
-queue_rules:
-  - name: default
-    queue_conditions:
-      - check-success=mhg-i21788-check-never
 pull_request_rules:
   - name: default
     conditions:
       - base=main
-    actions:
-      queue:
-        name: default
-  - name: 'mhg-i21788 rule <img src=x onerror="window.__mhg21788rule=1">'
-    conditions:
-      - 'head=mhg-i21788-cond-<img/src=x/onerror=window.__mhg21788cond=1>'
-    actions:
-      comment:
-        message: 'mhg-i21788 comment <img src=x onerror="window.__mhg21788cmt=1">'
-  - name: 'mhg-i21788 queue <img src=x onerror="window.__mhg21788q=1">'
-    conditions:
-      - base=mhg-i21788-base
     actions:
       queue:
         name: default

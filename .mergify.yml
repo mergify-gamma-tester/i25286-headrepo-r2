@@ -9,5 +9,5 @@ scopes:
   source:
     files:
       default:
-        include: ['**/*']
+        patterns: ['**/*']
     manual: null

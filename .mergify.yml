@@ -6,5 +6,4 @@ pull_request_rules:
       queue:
         name: default
 scopes:
-  source:
-    - manual
+  source: [manual]

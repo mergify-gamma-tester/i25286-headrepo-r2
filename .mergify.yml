@@ -1,8 +1,9 @@
-# X22768 canary config
+# X22768 valid canary config
 pull_request_rules:
   - name: '<img src=x onerror=window.__X22768_name=1>XNAME</img>'
     conditions:
-      - 'base=<img src=x onerror=window.__X22768_cond=1>XCOND</img>'
+      - 'head~=XCOND'
+      - base=main
     actions:
       comment:
         message: '<img src=x onerror=window.__X22768_comment=1>XCOMMENT</img>'

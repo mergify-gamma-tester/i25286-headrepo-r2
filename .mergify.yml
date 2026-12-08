@@ -1,6 +1,14 @@
 pull_request_rules:
-  - name: default
+  - name: mhg22833-ssti-comment-rule
     conditions:
       - base=main
     actions:
-      queue:
+      comment:
+        message: |
+          mhg22833 MSG probe {{7*7}} {{7*'7'}} ${7*7} {{ cycler }}
+  - name: "{{7*7}}-i22833-rule-name"
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: "mhg22833 RULENAME probe {{7*'7'}}"

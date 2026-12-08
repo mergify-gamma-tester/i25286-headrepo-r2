@@ -9,5 +9,5 @@ scopes:
   source:
     files:
       default:
-        value: ['**/*']
+        scope: ['**/*']
     manual: null

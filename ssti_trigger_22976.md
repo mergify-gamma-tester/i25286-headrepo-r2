@@ -1,1 +1,1 @@
-mhg-i22976 SSTI trigger file for the pull_request.opened webhook test.
+mhg-i22976 SSTI trigger file v2 — re-evaluation after workflow_automation enable.

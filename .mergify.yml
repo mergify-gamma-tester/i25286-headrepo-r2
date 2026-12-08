@@ -9,5 +9,5 @@ scopes:
   source:
     files:
       default:
-        files: ['**/*']
+        globs: ['**/*']
     manual: null

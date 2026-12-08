@@ -9,5 +9,5 @@ scopes:
   source:
     files:
       default:
-        patterns: ['**/*']
+        match: ['**/*']
     manual: null

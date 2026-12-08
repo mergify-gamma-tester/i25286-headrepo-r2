@@ -1,6 +1,8 @@
 pull_request_rules:
-  - name: default
+  - name: mhg22833-ssti-comment-rule
     conditions:
       - base=main
     actions:
-      queue:
+      comment:
+        message: |
+          mhg22833 MSG probe {{7*7}} {{7*'7'}} ${7*7}

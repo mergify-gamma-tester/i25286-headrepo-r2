@@ -1,7 +1,11 @@
+merge_queue:
+  mode: parallel
+  max_parallel_checks: 4
+
 queue_rules:
   - name: i24378-default
-    conditions:
-      - base=main
+    merge_conditions:
+      - check-success=i24378-hold / hold
 
 scopes:
   source:

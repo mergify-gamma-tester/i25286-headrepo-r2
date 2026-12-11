@@ -1,5 +1,19 @@
-# i24195probe <img src=x onerror=window.__i24195probe=1>
-merge_protections:
-- name: i24195probe <svg onload=window.__i24195probe=2></svg>
-  if: []
-  success_conditions: []
+pull_request_rules:
+  - name: i24299-automerge-disabled
+    conditions: []
+    actions:
+      log:
+        message: i24299 scopes test
+scopes:
+  source:
+    files:
+      alpha:
+        include:
+          - "alpha/**"
+    manual: null
+    barrier_files:
+      include:
+        - "barrier.txt"
+  capacities:
+    alpha: 1
+  default_capacity: 1

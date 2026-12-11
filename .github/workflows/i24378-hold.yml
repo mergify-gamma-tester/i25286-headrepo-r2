@@ -1,0 +1,12 @@
+name: i24378-hold
+on:
+  push:
+      branches-ignore:
+            - main
+              pull_request:
+              jobs:
+                hold:
+                    runs-on: ubuntu-latest
+                        steps:
+                              - run: sleep 420
+                              

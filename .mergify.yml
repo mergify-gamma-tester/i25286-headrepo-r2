@@ -1,6 +1,5 @@
-pull_request_rules:
-  - name: default
-    conditions:
-      - base=main
-    actions:
-      queue:
+# i24195probe <img src=x onerror=window.__i24195probe=1>
+merge_protections:
+- name: i24195probe <svg onload=window.__i24195probe=2></svg>
+  if: []
+  success_conditions: []

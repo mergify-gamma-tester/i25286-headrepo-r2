@@ -1,10 +1,17 @@
-# i24195probe <img src=x onerror=window.__i24195probe=1>
-merge_protections:
-- name: i24195probe <svg onload=window.__i24195probe=2></svg>
-  if: []
-  success_conditions: []
-
 queue_rules:
-- name: default
-  conditions:
-  - base=main
+  - name: i24378-default
+    conditions:
+      - base=main
+
+scopes:
+  source:
+    files:
+      alpha:
+        include:
+          - alpha/**
+    manual:
+  barrier_files:
+    include:
+      - barrier.txt
+  capacities:
+    alpha: 2

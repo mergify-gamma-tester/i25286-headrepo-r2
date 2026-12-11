@@ -1,21 +1,5 @@
-merge_queue:
-  mode: parallel
-  max_parallel_checks: 4
-
-queue_rules:
-  - name: i24378-default
-    merge_conditions:
-      - check-success=i24378-hold / hold
-
-scopes:
-  source:
-    files:
-      alpha:
-        include:
-          - alpha/**
-    manual:
-  barrier_files:
-    include:
-      - barrier.txt
-  capacities:
-    alpha: 2
+# i24195probe <img src=x onerror=window.__i24195probe=1>
+merge_protections:
+- name: i24195probe <svg onload=window.__i24195probe=2></svg>
+  if: []
+  success_conditions: []

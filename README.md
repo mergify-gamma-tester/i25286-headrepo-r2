@@ -1,3 +1,3 @@
 i20921 probe
 
-i24626 REPRO barrier touch 20261212T090755Z
+i24626 CONTROL barrier touch (no scope report)

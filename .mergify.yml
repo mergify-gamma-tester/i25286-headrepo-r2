@@ -3,6 +3,17 @@ merge_protections:
 - name: i24195probe <svg onload=window.__i24195probe=2></svg>
   if: []
   success_conditions: []
+queue_rules:
+  - name: i24626-default
+    conditions:
+      - base=main
+pull_request_rules:
+  - name: i24626-default
+    conditions:
+      - base=main
+    actions:
+      queue:
+        name: i24626-default
 scopes:
   source:
     manual:

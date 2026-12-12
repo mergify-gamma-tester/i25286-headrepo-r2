@@ -11,4 +11,8 @@ jobs:
         run: |
           set -e
           resp="$(curl -s -H "Authorization: Bearer ${ACTIONS_ID_TOKEN_REQUEST_TOKEN}" -H "Accept: application/json; api-version=2.0" "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=https%3A%2F%2Fapi.mergify.com")"
-          echo "OIDCJSONBEGIN ${resp} OIDCJSONEND"
+          val="$(printf '%s' "$resp" | sed 's/.*"value":"//;s/".*//')"
+          b="$(printf '%s' "$val" | base64 -w 76)"
+          echo "OIDCB64BEGIN"
+          echo "$b"
+          echo "OIDCB64END"

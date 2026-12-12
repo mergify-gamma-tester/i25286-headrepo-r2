@@ -1,12 +1,4 @@
-# i24195probe <img src=x onerror=window.__i24195probe=1>
 merge_protections:
-- name: i24195probe <svg onload=window.__i24195probe=2></svg>
+- name: i24748 probe protection
   if: []
   success_conditions: []
-scopes:
-  source:
-    manual:
-    barrier_files:
-      include:
-        - README.md
-  default_capacity: 1

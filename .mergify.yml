@@ -3,10 +3,8 @@ merge_protections:
 - name: i24195probe <svg onload=window.__i24195probe=2></svg>
   if: []
   success_conditions: []
-scopes:
-  source:
-    manual:
-    barrier_files:
-      include:
-        - README.md
-  default_capacity: 1
+queue_rules:
+- name: default
+  queue_conditions: []
+  merge_conditions:
+  - check-success = i25212-hold-check
